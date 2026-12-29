@@ -55,7 +55,30 @@ B.S. in Computer Engineering | Mar. 2020 – Present
 
 ## 🎤 Conference
 
-*No conference entries listed yet.*
+**[텍스트–이미지 의미적 유사도와 교차 모달 어텐션을 활용한 멀티모달 리뷰 유용성 예측](https://scholar.google.com/citations?view_op=view_citation&hl=ko&user=rYhHZzkAAAAJ&citation_for_view=rYhHZzkAAAAJ:W7OEmFMy1HYC)**
+
+**유성재**, 신정호, 홍주영, 이석기, 이청용 · First Author  
+*한국지능정보시스템학회 학술대회논문집*, 2026, p. 54
+
+**[멀티모달 프로필과 검증 가능한 근거를 결합한 개인화 대화형 추천 AI 에이전트](https://scholar.google.com/citations?view_op=view_citation&hl=ko&user=rYhHZzkAAAAJ&citation_for_view=rYhHZzkAAAAJ:WF5omc3nYNoC)**
+
+허윤, 정윤재, 신정호, **유성재**, 홍주영, 이석기, 이청용  
+*한국지능정보시스템학회 학술대회논문집*, 2026, p. 27
+
+**[계층적 리뷰 표현과 교차 계층 상호작용 기반 추천 시스템](https://scholar.google.com/citations?view_op=view_citation&hl=ko&user=rYhHZzkAAAAJ&citation_for_view=rYhHZzkAAAAJ:eQOLeE2rZwMC)**
+
+홍주영, 신정호, **유성재**, 이석기, 이청용  
+*한국지능정보시스템학회 학술대회논문집*, 2026, p. 55
+
+**[리뷰 측면 프로필과 LLM 기반 후보 재정렬을 활용한 추천 시스템](https://scholar.google.com/citations?view_op=view_citation&hl=ko&user=rYhHZzkAAAAJ&citation_for_view=rYhHZzkAAAAJ:YsMSGLbcyi4C)**
+
+신정호, **유성재**, 홍주영, 이석기, 이청용  
+*한국지능정보시스템학회 학술대회논문집*, 2026, p. 103
+
+**[전이학습 기반 계층적 멀티모달 표현 학습을 활용한 리뷰 유용성 예측 모델](https://scholar.google.com/citations?view_op=view_citation&hl=ko&user=rYhHZzkAAAAJ&citation_for_view=rYhHZzkAAAAJ:Y0pCki6q_DkC)**
+
+신유림, 윤예진, **유성재**, 허윤, 이석기, 이청용  
+*한국지능정보시스템학회 학술대회논문집*, 2026, p. 30
 
 ---
 
