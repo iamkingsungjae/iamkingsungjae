@@ -6,11 +6,11 @@
 
 **Integrated B.S.–M.S. Student · PRISM Lab · Hansung University**
 
-[![Website](https://img.shields.io/badge/Website-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://iamkingsungjae.github.io/)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=rYhHZzkAAAAJ)
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-00A98F?style=flat-square&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Sungjae-You-2)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%EC%9C%A0%EC%84%B1%EC%9E%AC-%EB%B9%85%EB%8D%B0%EC%9D%B4%ED%84%B0%ED%8A%B8%EB%9E%99-780b5142b/)
 [![Email](https://img.shields.io/badge/Email-475569?style=flat-square&logo=maildotru&logoColor=white)](mailto:dbtjdwo811@hansung.ac.kr)
+[![PRISM Lab](https://img.shields.io/badge/PRISM_Lab-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://prism-ailab.github.io/prism-lab/)
 
 </div>
 
