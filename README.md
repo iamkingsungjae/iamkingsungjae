@@ -1,8 +1,6 @@
 <div align="center">
 
-# Sungjae You · 유성재
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3200&pause=1100&color=2563EB&center=true&vCenter=true&width=650&height=50&lines=Personalized+AI+Research;Recommender+Systems;Multimodal+Learning" alt="Personalized AI Research · Recommender Systems · Multimodal Learning" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=54&duration=3000&pause=1200&color=2563EB&center=true&vCenter=true&width=650&height=110&lines=HELLO;Sungjae+You" alt="HELLO · Sungjae You" />
 
 **Integrated B.S.–M.S. Student · PRISM Lab · Hansung University**
 
@@ -18,7 +16,7 @@
 
 ## 👋 About
 
-I am an integrated B.S.–M.S. student in the Division of Computer Engineering at Hansung University and a member of [PRISM Lab](https://prism-ailab.github.io/prism-lab/). My research explores how AI can better understand and personalize user preferences through natural language processing and multimodal learning.
+I am an integrated B.S.–M.S. student in the Division of Computer Engineering at Hansung University and a member of PRISM Lab. My research explores how AI can better understand and personalize user preferences through natural language processing and multimodal learning.
 
 Recently, I have been exploring LLMs and LLM-based agents for generative, conversational, and explainable recommendation.
 
@@ -36,7 +34,7 @@ Recently, I have been exploring LLMs and LLM-based agents for generative, conver
 
 **Hansung University** · Seoul, Korea  
 Integrated B.S.–M.S. Student, Division of Computer Engineering  
-[PRISM Lab](https://prism-ailab.github.io/prism-lab/) | Sep. 2026 – Present
+PRISM Lab | Sep. 2026 – Present
 
 **Hansung University** · Seoul, Korea  
 B.S. in Computer Engineering | Mar. 2020 – Present
@@ -91,14 +89,6 @@ Hanium ICT Mentoring Program
 
 [![GitHub Organization](https://img.shields.io/badge/Organization-VoicePhishing--SafeTalk--Hanium-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/VoicePhishing-SafeTalk-Hanium)
 
-<details>
-<summary><b>Project Details</b></summary>
-
-- Built the voice pipeline for live phone calls, including audio ingestion and preprocessing, synthetic-voice detection with AASIST, and speech-to-text.
-- Integrated the voice signals with a rule-, RAG-, and LLM-based risk analysis pipeline for real-time phishing detection.
-
-</details>
-
 ### Findish — AI Dining Platform for Personal and Group Recommendation
 
 Hansung University Capstone Design  
@@ -106,14 +96,6 @@ Hansung University Capstone Design
 🏆 **Best Project Award**, 2026 Hansung University Capstone Design Exhibition
 
 [![GitHub Organization](https://img.shields.io/badge/Organization-SinseonSeolnongtang-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/SinseonSeolnongtang)
-
-<details>
-<summary><b>Project Details</b></summary>
-
-- Built the data foundation of the recommendation engine, splitting restaurant reviews into 83,310 sentences and tagging six aspects and sentiment.
-- Built text and multimodal embeddings using SigLIP2 to match each aspect with representative review images.
-
-</details>
 
 ### Panel Insight — Survey Panel Search and Clustering Platform
 
@@ -124,10 +106,3 @@ Industry-Academia SW Capstone Design, Hansung University
 [![Backend](https://img.shields.io/badge/2025__8__G__BE-2563EB?style=flat-square&logo=github&logoColor=white)](https://github.com/hansung-sw-capstone-2025-2/2025_8_G_BE)
 [![Frontend](https://img.shields.io/badge/2025__8__G__FE-2563EB?style=flat-square&logo=github&logoColor=white)](https://github.com/hansung-sw-capstone-2025-2/2025_8_G_FE)
 
-<details>
-<summary><b>Project Details</b></summary>
-
-- Led a four-person team developing a web service for natural-language survey panel retrieval using vector search.
-- Built panel clustering with HDBSCAN, UMAP visualization, and side-by-side comparison.
-
-</details>
