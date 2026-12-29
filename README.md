@@ -12,15 +12,13 @@
 
 </div>
 
----
-
-## 👋 About
+# About
 
 I am an integrated B.S.–M.S. student in the Division of Computer Engineering at Hansung University and a member of PRISM Lab. My research explores how AI can better understand and personalize user preferences through natural language processing and multimodal learning.
 
 Recently, I have been exploring LLMs and LLM-based agents for generative, conversational, and explainable recommendation.
 
-## 🔬 Research Interests
+# Research Interests
 
 ![Recommender Systems](https://img.shields.io/badge/Recommender_Systems-2563EB?style=flat-square)
 ![Natural Language Processing](https://img.shields.io/badge/Natural_Language_Processing-2563EB?style=flat-square)
@@ -28,9 +26,7 @@ Recently, I have been exploring LLMs and LLM-based agents for generative, conver
 ![Large Language Models](https://img.shields.io/badge/Large_Language_Models-2563EB?style=flat-square)
 ![LLM-based Agents](https://img.shields.io/badge/LLM--based_Agents-2563EB?style=flat-square)
 
----
-
-## 🎓 Education
+# Education
 
 **Hansung University** · Seoul, Korea  
 Integrated B.S.–M.S. Student, Division of Computer Engineering  
@@ -39,48 +35,19 @@ PRISM Lab | Sep. 2026 – Present
 **Hansung University** · Seoul, Korea  
 B.S. in Computer Engineering | Mar. 2020 – Present
 
----
+# Publications
 
-## 📄 Publications
+- **유성재**, 신유림, 허윤, 신정호, 이석기, 이청용. (2026). 텍스트와 이미지의 계층적 표현 융합을 활용한 멀티모달 리뷰 유용성 예측. *한국IT서비스학회지*, 25(5), 283–300.
 
-**Hierarchical Fusion of Textual and Visual Features for Multimodal Review Helpfulness Prediction**
+# Conference
 
-**Sungjae You**, Yurim Shin, Yoon Heo, Jeongho Shin, Qinglong Li, Seok-Kee Lee  
-*Journal of Information Technology Services*  
-![Accepted](https://img.shields.io/badge/Status-Accepted-15803D?style=flat-square)
+- **유성재**, 신정호, 홍주영, 이석기, 이청용. (2026). 텍스트–이미지 의미적 유사도와 교차 모달 어텐션을 활용한 멀티모달 리뷰 유용성 예측. *한국지능정보시스템학회 학술대회논문집*, p. 54.
+- 허윤, 정윤재, 신정호, **유성재**, 홍주영, 이석기, 이청용. (2026). 멀티모달 프로필과 검증 가능한 근거를 결합한 개인화 대화형 추천 AI 에이전트. *한국지능정보시스템학회 학술대회논문집*, p. 27.
+- 홍주영, 신정호, **유성재**, 이석기, 이청용. (2026). 계층적 리뷰 표현과 교차 계층 상호작용 기반 추천 시스템. *한국지능정보시스템학회 학술대회논문집*, p. 55.
+- 신정호, **유성재**, 홍주영, 이석기, 이청용. (2026). 리뷰 측면 프로필과 LLM 기반 후보 재정렬을 활용한 추천 시스템. *한국지능정보시스템학회 학술대회논문집*, p. 103.
+- 신유림, 윤예진, **유성재**, 허윤, 이석기, 이청용. (2026). 전이학습 기반 계층적 멀티모달 표현 학습을 활용한 리뷰 유용성 예측 모델. *한국지능정보시스템학회 학술대회논문집*, p. 30.
 
----
-
-## 🎤 Conference
-
-**[텍스트–이미지 의미적 유사도와 교차 모달 어텐션을 활용한 멀티모달 리뷰 유용성 예측](https://scholar.google.com/citations?view_op=view_citation&hl=ko&user=rYhHZzkAAAAJ&citation_for_view=rYhHZzkAAAAJ:W7OEmFMy1HYC)**
-
-**유성재**, 신정호, 홍주영, 이석기, 이청용 · First Author  
-*한국지능정보시스템학회 학술대회논문집*, 2026, p. 54
-
-**[멀티모달 프로필과 검증 가능한 근거를 결합한 개인화 대화형 추천 AI 에이전트](https://scholar.google.com/citations?view_op=view_citation&hl=ko&user=rYhHZzkAAAAJ&citation_for_view=rYhHZzkAAAAJ:WF5omc3nYNoC)**
-
-허윤, 정윤재, 신정호, **유성재**, 홍주영, 이석기, 이청용  
-*한국지능정보시스템학회 학술대회논문집*, 2026, p. 27
-
-**[계층적 리뷰 표현과 교차 계층 상호작용 기반 추천 시스템](https://scholar.google.com/citations?view_op=view_citation&hl=ko&user=rYhHZzkAAAAJ&citation_for_view=rYhHZzkAAAAJ:eQOLeE2rZwMC)**
-
-홍주영, 신정호, **유성재**, 이석기, 이청용  
-*한국지능정보시스템학회 학술대회논문집*, 2026, p. 55
-
-**[리뷰 측면 프로필과 LLM 기반 후보 재정렬을 활용한 추천 시스템](https://scholar.google.com/citations?view_op=view_citation&hl=ko&user=rYhHZzkAAAAJ&citation_for_view=rYhHZzkAAAAJ:YsMSGLbcyi4C)**
-
-신정호, **유성재**, 홍주영, 이석기, 이청용  
-*한국지능정보시스템학회 학술대회논문집*, 2026, p. 103
-
-**[전이학습 기반 계층적 멀티모달 표현 학습을 활용한 리뷰 유용성 예측 모델](https://scholar.google.com/citations?view_op=view_citation&hl=ko&user=rYhHZzkAAAAJ&citation_for_view=rYhHZzkAAAAJ:Y0pCki6q_DkC)**
-
-신유림, 윤예진, **유성재**, 허윤, 이석기, 이청용  
-*한국지능정보시스템학회 학술대회논문집*, 2026, p. 30
-
----
-
-## 💼 Projects
+# Projects
 
 ### SafeTalk — Real-Time Voice Phishing Detection
 
@@ -93,7 +60,7 @@ Hanium ICT Mentoring Program
 
 Hansung University Capstone Design  
 **Role:** Data | Mar. 2026 – Jun. 2026  
-🏆 **Best Project Award**, 2026 Hansung University Capstone Design Exhibition
+**Best Project Award**, 2026 Hansung University Capstone Design Exhibition
 
 [![GitHub Organization](https://img.shields.io/badge/Organization-SinseonSeolnongtang-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/SinseonSeolnongtang)
 
